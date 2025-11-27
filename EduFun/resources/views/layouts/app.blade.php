@@ -50,7 +50,7 @@
 
     <footer class="footer mt-auto">
         <div class="container">
-            <p class="mb-0">© EduFun 2024 | Web Programming | Nama Anda | NIM Anda</p>
+            <p class="mb-0">© EduFun 2025 | Web Programming | Arthur Nelson Kings Pranoto | 2702276304</p>
         </div>
     </footer>
 
